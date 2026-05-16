@@ -1,0 +1,217 @@
+/* Ghibli-card unique styling — watercolor paper + serif headings + warm earth tones */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(58, 53, 48, 0.12);
+}
+
+.back {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.back:hover { color: var(--ink); }
+
+.brand {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}
+
+.main {
+  flex: 1;
+  padding: 48px 0 32px;
+}
+
+.title-wrap {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: var(--accent);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 900;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
+.lead {
+  font-size: 16px;
+  color: var(--ink-soft);
+  max-width: 540px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 56px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; gap: 32px; }
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid rgba(58, 53, 48, 0.2);
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 0;
+  font-size: 16px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  font-family: 'Noto Sans TC', sans-serif;
+}
+.input:focus {
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 0;
+  transition: all 0.2s;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+  border: 1.5px solid rgba(58, 53, 48, 0.4);
+}
+.btn-secondary:hover { background: rgba(58, 53, 48, 0.05); }
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+  border: 1.5px solid var(--ink);
+}
+.btn-primary:hover { background: var(--accent); border-color: var(--accent); }
+
+.hint {
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-style: italic;
+  margin: 8px 0 0;
+}
+
+.preview-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.preview {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transform: rotate(-1deg);
+  transition: transform 0.3s;
+  background: white;
+}
+
+.preview:hover { transform: rotate(0); }
+
+.card {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footer {
+  margin-top: 64px;
+  padding: 32px 0 48px;
+  text-align: center;
+  border-top: 1px solid rgba(58, 53, 48, 0.12);
+}
+
+.footer p {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0 0 16px;
+  font-style: italic;
+}
+
+.cta {
+  display: inline-block;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--ink);
+  text-decoration: none;
+  padding: 10px 24px;
+  border: 1.5px solid var(--ink);
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+.cta:hover { background: var(--ink); color: var(--paper); }

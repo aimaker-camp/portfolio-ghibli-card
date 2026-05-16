@@ -1,0 +1,57 @@
+/* === 吉卜力風自介卡 ・ 水彩風 styling ===
+ * Watercolor + Noto Serif + warm earth tones.
+ * Deliberately different from other portfolio works.
+ */
+
+:root {
+  --paper: #f4ebd0;
+  --paper-shadow: #e8dab8;
+  --ink: #3a3530;
+  --ink-soft: #6b5d4f;
+  --accent: #c97050;
+  --moss: #7e9b6a;
+  --sky: #a8c5e0;
+  --shadow: 0 30px 60px -20px rgba(58, 53, 48, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Noto Sans TC', system-ui, sans-serif;
+  min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at top left, rgba(200, 220, 235, 0.4), transparent 60%),
+    radial-gradient(ellipse at bottom right, rgba(212, 153, 124, 0.25), transparent 60%),
+    var(--paper);
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: 'Noto Serif TC', 'Times New Roman', serif;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input {
+  font-family: inherit;
+}
